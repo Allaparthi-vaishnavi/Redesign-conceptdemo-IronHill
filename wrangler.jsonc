@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "conceptdemo-ironhill",
+  "compatibility_date": "2025-09-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "Redesign conceptdemo IronHill"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
